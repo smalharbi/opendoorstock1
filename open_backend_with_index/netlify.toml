@@ -1,0 +1,11 @@
+[functions]
+node_bundler = "esbuild"
+directory = "netlify/functions"
+
+[[scheduled.functions]]
+name = "news"
+schedule = "*/10 * * * *"
+
+[[scheduled.functions]]
+name = "sentiment"
+schedule = "*/15 * * * *"
